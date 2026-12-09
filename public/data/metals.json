@@ -1,25 +1,25 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-08T23:41:18.390Z",
+  "updatedAt": "2026-12-09T02:01:29.863Z",
   "prices": [
     {
       "label": "Gold",
-      "price": 3753.43,
+      "price": 3743.97,
       "changePct": null
     },
     {
       "label": "Silver",
-      "price": 44.817,
+      "price": 44.6675,
       "changePct": null
     },
     {
       "label": "Platinum",
-      "price": 1344,
+      "price": 1341.718,
       "changePct": null
     },
     {
       "label": "Copper",
-      "price": 0.3818,
+      "price": 0.383,
       "changePct": null
     }
   ]
