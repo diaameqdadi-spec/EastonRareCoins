@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-19T23:14:04.917Z",
+  "updatedAt": "2026-12-20T17:26:53.933Z",
   "prices": [
     {
       "label": "Gold",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Platinum",
-      "price": 1320.2,
+      "price": 1324.203,
       "changePct": null
     },
     {
