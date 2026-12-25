@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-24T21:24:15.219Z",
+  "updatedAt": "2026-12-25T00:26:10.557Z",
   "prices": [
     {
       "label": "Gold",
@@ -19,7 +19,7 @@
     },
     {
       "label": "Copper",
-      "price": 0.379,
+      "price": 0.3791,
       "changePct": null
     }
   ]
