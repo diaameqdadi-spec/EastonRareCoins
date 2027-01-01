@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-31T22:04:01.185Z",
+  "updatedAt": "2027-01-01T01:28:43.849Z",
   "prices": [
     {
       "label": "Gold",
-      "price": 3576.95,
+      "price": 3572.37,
       "changePct": null
     },
     {
